@@ -6,3 +6,9 @@ tier = 5
 owner = "SigmaOS Team"
 purpose = "Desktop panel/taskbar with app launcher, system tray, and workspace indicator"
 dependencies = ["SigmaOS-desktop"]
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-panels"
+date = "2026-12-07"
+note = "Generated scaffold stub; working implementation already exists in SigmaOS-panels. Repo archived (reversible via unarchive)."
