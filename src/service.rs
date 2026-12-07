@@ -7,13 +7,11 @@ pub enum ServiceStatus {
     Failed(String),
 }
 pub struct Service {
-    config: Config,
     status: ServiceStatus,
 }
 impl Service {
-    pub fn new(config: Config) -> Self {
+    pub fn new(_config: Config) -> Self {
         Self {
-            config,
             status: ServiceStatus::Stopped,
         }
     }
