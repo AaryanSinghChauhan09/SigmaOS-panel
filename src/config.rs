@@ -26,7 +26,22 @@ impl Config {
         }
         Ok(())
     }
-    pub fn from_file(_path: &str) -> Result<Self> {
-        Ok(Self::default())
+    /// Load configuration from a TOML file; missing or malformed files
+    /// are errors — use `Config::default()` for defaults.
+    pub fn from_file(path: &str) -> Result<Self> {
+        let content = std::fs::read_to_string(path)
+            .map_err(|e| ComponentError::Config(format!("cannot read {path}: {e}")))?;
+        let config: Self = toml::from_str(&content)
+            .map_err(|e| ComponentError::Config(format!("invalid TOML in {path}: {e}")))?;
+        config.validate()?;
+        Ok(config)
+    }
+
+    /// Serialize this configuration as TOML.
+    pub fn to_file(&self, path: &str) -> Result<()> {
+        let content = toml::to_string_pretty(self)
+            .map_err(|e| ComponentError::Config(format!("cannot serialize config: {e}")))?;
+        std::fs::write(path, content)?;
+        Ok(())
     }
 }
