@@ -1,6 +1,6 @@
 ---
 name: sigmaos-panel-maintenance
-description: Maintain SigmaOS-panel (system): Maintain SigmaOS-panel implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-panel (system): Maintain SigmaOS-panel implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-panel Maintenance & Parity Skill
