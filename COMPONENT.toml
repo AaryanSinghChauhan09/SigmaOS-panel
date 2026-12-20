@@ -1,5 +1,6 @@
 [component]
 name = "SigmaOS-panel"
+description = "Desktop panel/taskbar with app launcher, system tray, and workspace indicator"
 version = "0.1.0"
 maturity = "alpha"
 tier = 5
