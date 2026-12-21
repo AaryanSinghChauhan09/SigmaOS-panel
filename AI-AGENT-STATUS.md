@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-panel
 - **Description:** Desktop panel/taskbar with app launcher, system tray, and workspace indicator
-- **Implementation:** Rust crate — 9 source file(s), ~838 LOC
+- **Implementation:** Rust — 10 source file(s), ~848 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: regenerate README with status/consolidation info (2026-12-21)
+- **Last commit:** docs(skill): fill maintenance status fields from STATUS.md (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
