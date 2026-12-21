@@ -4,7 +4,7 @@ Desktop panel/taskbar with app launcher, system tray, and workspace indicator
 
 ## Overview
 
-`SigmaOS-panel` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-panel` — Desktop panel/taskbar with app launcher, system tray, and workspace indicator. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
