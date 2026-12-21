@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 9 source file(s), ~838 non-empty LOC
 - **Tests:** `tests/` present
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-panels`
+
+Generated scaffold stub; working implementation already exists in SigmaOS-panels. Repo archived (reversible via unarchive).
+
 ## CLI
 
 ```
