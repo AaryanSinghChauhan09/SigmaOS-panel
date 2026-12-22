@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Taskbar / panel applet host
+- **Description:** Desktop panel/taskbar with app launcher, system tray, and workspace indicator
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-panel` · Version `0.1.0` · Kind `panel` · Category `Desktop/UI`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
