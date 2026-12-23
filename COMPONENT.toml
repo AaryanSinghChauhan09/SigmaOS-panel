@@ -1,6 +1,7 @@
 [component]
 name = "SigmaOS-panel"
 description = "Desktop panel/taskbar with app launcher, system tray, and workspace indicator"
+language = "rust"
 license = "GPL-3.0-or-later"
 version = "0.1.0"
 maturity = "alpha"
