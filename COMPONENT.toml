@@ -4,7 +4,6 @@ description = "Desktop panel/taskbar with app launcher, system tray, and workspa
 language = "rust"
 license = "GPL-3.0-or-later"
 version = "0.1.0"
-maturity = "alpha"
 tier = 5
 owner = "SigmaOS Team"
 purpose = "Desktop panel/taskbar with app launcher, system tray, and workspace indicator"
